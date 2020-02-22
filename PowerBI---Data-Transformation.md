@@ -12,7 +12,7 @@ In order to do the exercises please first download the following files. If the f
 VanArsdel's US office stores the sales data on an Access database. You will need to perform analysis on that data, but before you can do so, you need to import the data to Power BI Desktop and perform some transformations.
 IMPORTANT! Before you start, if your locale settings are not English (United States), you might want to change this, since the data you will import is based on this locale. This is covered in "Changing Locale".
 
-3. Open **Power BI Desktop**.
+1. Open **Power BI Desktop**.
 4. Click **Get data**.
 5. Click **Access database**, and click **Connect**.
 6. Navigate to the folder where you saved (and extracted) the Exercise 1 zip file needed for the exercises. **Select PowerBI.accdb**, and click **Open**.
