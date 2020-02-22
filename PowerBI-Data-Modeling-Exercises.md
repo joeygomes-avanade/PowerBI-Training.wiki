@@ -82,15 +82,14 @@ Year-to-date (YTD) is a period starting from the beginning of the current year a
 4.	YTD Sales Var %: calculates sales variance between this year and last year YTD sales in percentage. Format this measure as Percentage. (Hint: This is simply the percentage of YTD Sales Var from LY YTD Sales. You might find the DIVIDE function useful).
 Need a Little Help?
 If you're stuck, check out the following DAX expressions to calculate similar measures, but on Units instead of Revenue.
-•	YTD Total Units: YTD Total Units = TOTALYTD([Total Units],‘Date’[Date])
-•	LY YTD Total Units: LY YTD Total Units = CALCULATE([YTD Total Units],SAMEPERIODLASTYEAR(‘Date’[Date]))
-•	YTD Total Units Var: YTD Total Units Var = [YTD Total Units] [LY YTD Total Units]
-•	YTD Total Units Var %: YTD Total Units Var % = DIVIDE([YTD Total Units Var],[LY YTD Total Units])
-Exercise 4- Market Share
- Bookmark this page
+* YTD Total Units: YTD Total Units = TOTALYTD([Total Units],‘Date’[Date])
+* LY YTD Total Units: LY YTD Total Units = CALCULATE([YTD Total Units],SAMEPERIODLASTYEAR(‘Date’[Date]))
+* YTD Total Units Var: YTD Total Units Var = [YTD Total Units] [LY YTD Total Units]
+* YTD Total Units Var %: YTD Total Units Var % = DIVIDE([YTD Total Units Var],[LY YTD Total Units])
+# Exercise 4 - Market Share
 VanArsdel’s sales comprise of products manufactured by VanArsdel and other companies. You want to know how much of these sales are VanArsdel’s own manufactured products. You decide to show this share in numbers and %. Specifically, you will create the following measures:
-•	Total VanArsdel Sales: calculates sales where the manufacturer of the product is VanArsdel. Format this measure as Currency. (Hint: Use the CALCULATE function and filter by Manufacturer).
-•	% Sales Market Share: calculates the percentage of sales of VanArsdel manufactured products from the total sales. Format this measure as Percentage.
+* Total VanArsdel Sales: calculates sales where the manufacturer of the product is VanArsdel. Format this measure as Currency. (Hint: Use the CALCULATE function and filter by Manufacturer).
+* % Sales Market Share: calculates the percentage of sales of VanArsdel manufactured products from the total sales. Format this measure as Percentage.
 1.	If it is not already open, open the Lab 2 - Starting.pbix file.
 2.	In the navigation pane on the left, click Data.
 3.	In the navigation pane on the right, click Sales.
@@ -101,10 +100,9 @@ VanArsdel’s sales comprise of products manufactured by VanArsdel and other com
 8.	On the Modeling ribbon, click Format, and click Percentage.
 9.	Click Save, to save the Power BI file.
 If you're stuck, check out the following DAX expressions to calculate similar measures, but on Units instead of Revenue.
-•	Total VanArsdel Units: Total VanArsdel Units = CALCULATE([Total Units],Manufacturers[Manufacturer]=“VanArsdel”)
-•	% Units Market Share: % Units Market Share = IF([Total VanArsdel Units]=0,0,DIVIDE([Total VanArsdel Units],[Total Units],0))
-Exercise 5- Optimize the Data Model
- Bookmark this page
+* Total VanArsdel Units: Total VanArsdel Units = CALCULATE([Total Units],Manufacturers[Manufacturer]=“VanArsdel”)
+* % Units Market Share: % Units Market Share = IF([Total VanArsdel Units]=0,0,DIVIDE([Total VanArsdel Units],[Total Units],0))
+# Exercise 5 - Optimize the Data Model
 Now that you have the table relationships defined and the measures created, you want to optimize the data model before you create the visualizations.
 1.	If it is not already open, open the Lab 2 - Starting.pbix file.
 2.	Ensure both the International Sales and Country Population table are hidden from the report view using the following steps.
@@ -131,13 +129,13 @@ Now that you have the table relationships defined and the measures created, you 
 2.	Click the ellipses adjacent to ManufacturerID and click Hide in report view.
 3.	Click the ellipses adjacent to Manufacturer and click Hide in report view.
 4.	Hide the following fields on the Sales table from the report view.
-•	ProductID
-•	Date
-•	Zip
-•	Units
-•	Revenue
-•	Country Name
-•	CountryZip
+* ProductID
+* Date
+* Zip
+* Units
+* Revenue
+* Country Name
+* CountryZip
 1.	In the navigation pane on the right, click Sales, click the ellipses adjacent to ProductID and click Hide in report view.
 2.	Click the ellipses adjacent to Date and click Hide in report view.
 3.	Click the ellipses adjacent to Zip and click Hide in report view.
