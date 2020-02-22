@@ -142,4 +142,4 @@ Now that you have the table relationships defined and the measures created, you 
 5.	Click the ellipses adjacent to **Revenue** and click **Hide** in report view.
 6.	Click the ellipses adjacent to **Country Name** and click **Hide** in report view.
 7.	Click the ellipses adjacent to **CountryZip** and click **Hide** in report view.
-8.	Click **Save**, to save the Power BI file.
+8.	Click **Save**, to save the PowerBI file.
