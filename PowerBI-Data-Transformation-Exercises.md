@@ -60,7 +60,7 @@ Continue with your Power BI file from the previous exercise. You want to create 
 16.	Click **Date Filters** and click **After**.
 17.	In the first **Enter** or select a value field, type **31/12/1999** and click **OK**.
 18.	In **Queries**, select **Sales**.
-19.	On the **Home **ribbon, click **Append Queries**.
+19.	On the **Home** ribbon, click **Append Queries**.
 20.	Select **International Sales** and click **OK**.
 21.	On the **Add Column** ribbon, click **Custom Column**.
 22.	In New column name type **Country Name**.
