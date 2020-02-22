@@ -25,25 +25,24 @@ Before starting this lab, you should review the Power BI Desktop Modelling modul
 
 # Exercise 1 - Manage Table Relationships
 Power BI Desktop has automatically detected and created table relationships. So the first step is to ensure all the relationships are properly created, and if not, create them yourselves.
-1.	Start with the "Starting.pbix " file found after extracting the PowerBI_Starting.zip file.
-2.	Open the Starting.pbix file.
+1.	Start with the **"Starting.pbix"** file found after extracting the PowerBI_Starting.zip file.
+2.	Open the **Starting.pbix** file.
 3.	In the navigation pane on the left, click **Model**.
 4.	Notice that there is a many to one relationship from the ProductID column on the Sales table to the ProductID column on the Products table.
 5.	Notice that there is a many to one relationship from the ManufacturerID column on the Products table to the ManufacturerID column on the Manufacturers table.
-6.	Drag the Date column on the Sales table to the Date column on the Date table.
-Now you want to create a relationship between the Sales table and the Locations table. First, you merge the Country and Zip columns in both Sales and Locations table as a new column, CountryZip. Then, you create a relationship on the CountryZip column for both tables.
-1.	In the navigation pane on the left, click Data.
-2.	In the navigation pane on the right, click Location.
-3.	On the Modeling ribbon, click New Column.
+6.	Drag the **Date** column on the **Sales** table to the Date column on the **Date** table.
+Now you want to create a relationship between the Sales table and the Locations table. First, you merge the **Country** and **Zip** columns in both **Sales** and **Locations** table as a new column, _CountryZip_. Then, you create a relationship on the **CountryZip** column for both tables.
+1.	In the navigation pane on the left, click **Data**.
+2.	In the navigation pane on the right, click **Location**.
+3.	On the Modeling ribbon, click **New Column**.
 4.	In the formula bar for the new column, type `CountryZip = Location[Country] & ", " & Location[Zip]`, and press Enter.
 5.	In the navigation pane on the right, click Sales.
-6.	On the Modeling ribbon, click New Column.
-7.	In the formula bar for the new column, type CountryZip = Sales[Country Name] & ", " & Sales[Zip], and press Enter.
+6.	On the **Modeling** ribbon, click **New Column**.
+7.	In the formula bar for the new column, type `CountryZip = Sales[Country Name] & ", " & Sales[Zip]`, and press Enter.
 8.	In the navigation pane on the left, click Model.
-9.	Drag the CountryZip column on the Sales table to the CountryZip column on the Locations table.
-10.	Click Save, to save the Power BI file.
-Exercise 2- Last Year Comparison
- Bookmark this page
+9.	Drag the **CountryZip** column on the Sales table to the **CountryZip** column on the **Locations** table.
+10.	**Click Save**, to save the Power BI file.
+# Exercise 2- Last Year Comparison
 You want to know how much sales (revenue) in total does the VanArsdel have and to compare this with the figure from the same period last year. You need to create several calculated measures to help with this comparison. To do so, in either the Report view or the Data view, right-click the Sales table, click New Measure, and type in the corresponding DAX formulas for the measure you want to create. This will create the measures with the Home Table properties set to the Sales table.
 Specifically, you will create the following measures:
 1.	Total Sales: calculates the total sales. Format this measure as Currency. (Hint: Check out the SUM function).
@@ -51,21 +50,21 @@ Specifically, you will create the following measures:
 3.	Sales Var: calculates sales variance between this year and last year's sales. Format this measure as Currency. (Hint: This is simply the difference between Total Sales and LY Sales).
 4.	Sales Var %: calculates sales variance between this year and last year's sales in percentage. Format this measure as Percentage. (Hint: This is simply the percentage of Sales Var from LY Sales. You might find the DIVIDE function useful).
 1.	If it is not already open, open the Starting.pbix file.
-2.	In the navigation pane on the left, click Data.
-3.	In the navigation pane on the right, click Sales.
-4.	On the Modeling ribbon, click New Measure.
-5.	In the formula bar for the new measure, type `Total Sales = SUM(Sales[Revenue])`, and press Enter.
-6.	On the Modeling ribbon, click Format, click Currency, and click Currency general.
-7.	On the Modeling ribbon, click New Measure.
-8.	In the formula bar for the new measure, type `LY Sales = CALCULATE([Total Sales],SAMEPERIODLASTYEAR(‘Date’[Date]))`, and press Enter.
-9.	On the Modeling ribbon, click Format, click Currency, and click Currency general.
-10.	On the Modeling ribbon, click New Measure.
-11.	In the formula bar for the new measure, type `Sales Var = [Total Sales] - [LY Sales]`, and press Enter.
-12.	On the Modeling ribbon, click Format, click Currency, and click Currency general.
-13.	On the Modeling ribbon, click New Measure.
-14.	In the formula bar for the new measure, type `Sales Var % = DIVIDE([Sales Var],[LY Sales])`, and press Enter.
-15.	On the Modeling ribbon, click Format, and click Percentage.
-16.	Click Save, to save the Power BI file.
+2.	In the navigation pane on the left, click **Data**.
+3.	In the navigation pane on the right, click **Sales**.
+4.	On the **Modeling** ribbon, click **New Measure**.
+5.	In the formula bar for the new measure, type `Total Sales = SUM(Sales[Revenue])`, and press **Enter**.
+6.	On the **Modeling** ribbon, click Format, click **Currency**, and click **Currency** general.
+7.	On the **Modeling** ribbon, click **New Measure**.
+8.	In the formula bar for the new measure, type `LY Sales = CALCULATE([Total Sales],SAMEPERIODLASTYEAR(‘Date’[Date]))`, and press **Enter**.
+9.	On the **Modeling** ribbon, click **Format**, click Currency, and click **Currency** general.
+10.	On the **Modeling** ribbon, click **New Measure**.
+11.	In the formula bar for the new measure, type `Sales Var = [Total Sales] - [LY Sales]`, and press **Enter**.
+12.	On the **Modeling** ribbon, click **Format**, click **Currency**, and click **Currency** general.
+13.	On the **Modeling** ribbon, click **New Measure**.
+14.	In the formula bar for the new measure, type `Sales Var % = DIVIDE([Sales Var],[LY Sales])`, and press **Enter**.
+15.	On the **Modeling** ribbon, click **Format**, and click **Percentage**.
+16.	Click **Save**, to save the Power BI file.
 
 Tips?
 If you're stuck, check out the following DAX expressions to calculate similar measures, but on Units instead of Revenue. Don't copy paste the tips to your PowerBI file, but try to type the formula by yourself.
@@ -76,10 +75,10 @@ If you're stuck, check out the following DAX expressions to calculate similar me
 
 # Exercise 3 - Year to Date
 Year-to-date (YTD) is a period starting from the beginning of the current year and continuing up to the present date. You want to calculate the YTD sales and compare this with the figure from the same period last year. Specifically, you will create the following measures:
-1.	YTD Sales: calculates the YTD sales. Format this measure as Currency. (Hint: Check out the TOTALYTD function).
-2.	LY YTD Sales: calculates last year YTD sales. Format this measure as Currency. (Hint: You might find the CALCULATE and SAMEPERIODLASTYEAR function useful).
+1.	YTD Sales: calculates the YTD sales. Format this measure as **Currency**. (Hint: Check out the TOTALYTD function).
+2.	LY YTD Sales: calculates last year YTD sales. Format this measure as **Currency**. (Hint: You might find the CALCULATE and SAMEPERIODLASTYEAR function useful).
 3.	YTD Sales Var: calculates sales variance between this year and last year YTD sales. Format this measure as Currency. (Hint: This is simply the difference between YTD Sales and LY YTD Sales).
-4.	YTD Sales Var %: calculates sales variance between this year and last year YTD sales in percentage. Format this measure as Percentage. (Hint: This is simply the percentage of YTD Sales Var from LY YTD Sales. You might find the DIVIDE function useful).
+4.	YTD Sales Var %: calculates sales variance between this year and last year YTD sales in percentage. Format this measure as **Percentage**. (Hint: This is simply the percentage of YTD Sales Var from LY YTD Sales. You might find the DIVIDE function useful).
 Need a Little Help?
 If you're stuck, check out the following DAX expressions to calculate similar measures, but on Units instead of Revenue.
 * YTD Total Units: `YTD Total Units = TOTALYTD([Total Units],‘Date’[Date])`
@@ -105,29 +104,29 @@ If you're stuck, check out the following DAX expressions to calculate similar me
 # Exercise 5 - Optimize the Data Model
 Now that you have the table relationships defined and the measures created, you want to optimize the data model before you create the visualizations.
 1.	If it is not already open, open the Starting.pbix file.
-2.	Ensure both the International Sales and Country Population table are hidden from the report view using the following steps.
-3.	In the navigation pane on the left, click Data.
-4.	In the navigation pane on the right, click the ellipses (…) adjacent to International Sales and click Hide in report view.
-5.	In the navigation pane on the right, click the ellipses adjacent to Country Population and click Hide in report view.
-6.	Hide the following fields on the Date table from the report view:
+2.	Ensure both the International Sales and **Country Population** table are hidden from the report view using the following steps.
+3.	In the navigation pane on the left, click **Data**.
+4.	In the navigation pane on the right, click the ellipses (…) adjacent to **International Sales** and click **Hide** in report view.
+5.	In the navigation pane on the right, click the ellipses adjacent to **Country Population** and click Hide in report view.
+6.	Hide the following fields on the **Date** table from the report view:
 •	MonthNo
 •	MonthID
 •	Month
-1.	In the navigation pane on the right, click Date, click the ellipses adjacent to MonthNo and click Hide in report view.
-2.	In the navigation pane on the right, click Date, click the ellipses adjacent to MonthID and click Hide in report view.
-3.	In the navigation pane on the right, click Date, click the ellipses adjacent to Month and click Hide in report view.
-4.	Sort the MonthName column by the MonthNo column using the following step.
-5.	Click the MonthName column and, on the Modeling ribbon, click Sort by Column, and click MonthNo.
-6.	Hide the CountryZip field on the Location table and the ManufacturerID field on the Manufacturer table from the report view using the following steps.
-7.	In the navigation pane on the right, click Location, click the ellipses adjacent to CountryZip and click Hide in report view.
-8.	In the navigation pane on the right, click Manufacturer, click the ellipses adjacent to ManufacturerID and click Hide in report view.
+1.	In the navigation pane on the right, click **Date**, click the ellipses adjacent to MonthNo and click Hide in report view.
+2.	In the navigation pane on the right, click **Date**, click the ellipses adjacent to MonthID and click Hide in report view.
+3.	In the navigation pane on the right, click **Date**, click the ellipses adjacent to Month and click Hide in report view.
+4.	Sort the **MonthName** column by the **MonthNo** column using the following step.
+5.	Click the **MonthName** column and, on the **Modeling** ribbon, click Sort by **Column**, and click **MonthNo**.
+6.	Hide the **CountryZip** field on the **Location** table and the **ManufacturerID** field on the **Manufacturer** table from the report view using the following steps.
+7.	In the navigation pane on the right, click **Location**, click the ellipses adjacent to **CountryZip** and click Hide in report view.
+8.	In the navigation pane on the right, click **Manufacturer**, click the ellipses adjacent to **ManufacturerID** and click **Hide** in report view.
 9.	Hide the following fields on the Products table from the report view.
 •	ProductID
 •	ManufacturerID
 •	Manufacturer
 1.	In the navigation pane on the right, click Products, click the ellipses adjacent to ProductID and click Hide in report view.
-2.	Click the ellipses adjacent to ManufacturerID and click Hide in report view.
-3.	Click the ellipses adjacent to Manufacturer and click Hide in report view.
+2.	Click the ellipses adjacent to **ManufacturerID** and click **Hide** in report view.
+3.	Click the ellipses adjacent to **Manufacturer** and click **Hide** in report view.
 4.	Hide the following fields on the Sales table from the report view.
 * ProductID
 * Date
@@ -136,11 +135,11 @@ Now that you have the table relationships defined and the measures created, you 
 * Revenue
 * Country Name
 * CountryZip
-1.	In the navigation pane on the right, click Sales, click the ellipses adjacent to ProductID and click Hide in report view.
-2.	Click the ellipses adjacent to Date and click Hide in report view.
-3.	Click the ellipses adjacent to Zip and click Hide in report view.
-4.	Click the ellipses adjacent to Units and click Hide in report view.
-5.	Click the ellipses adjacent to Revenue and click Hide in report view.
-6.	Click the ellipses adjacent to Country Name and click Hide in report view.
-7.	Click the ellipses adjacent to CountryZip and click Hide in report view.
-8.	Click Save, to save the Power BI file.
+1.	In the navigation pane on the right, click **Sales**, click the ellipses adjacent to **ProductID** and click **Hide** in report view.
+2.	Click the ellipses adjacent to **Date** and click **Hide** in report view.
+3.	Click the ellipses adjacent to **Zip** and click **Hide** in report view.
+4.	Click the ellipses adjacent to **Units** and click **Hide** in report view.
+5.	Click the ellipses adjacent to **Revenue** and click **Hide** in report view.
+6.	Click the ellipses adjacent to **Country Name** and click **Hide** in report view.
+7.	Click the ellipses adjacent to **CountryZip** and click **Hide** in report view.
+8.	Click **Save**, to save the Power BI file.
