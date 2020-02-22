@@ -64,15 +64,14 @@ Continue with your Power BI file from the previous exercise. You want to create 
 20.	Select **International Sales** and click **OK**.
 21.	On the **Add Column** ribbon, click **Custom Column**.
 22.	In New column name type **Country Name**.
-23.	To replace null values with **USA**, in Custom column formula, type the following formula and click **OK**:
-
+23.	To replace null values with **USA**, in Custom column formula, type the following formula and click **OK**: 
 `= if [Country] = null then "USA" else [Country]`
 24.	Right-click the header of the **Country**column and click **Remove**.
 25.	Click the **Home** ribbon.
 26.	Click **Close & Apply**.
 27.	Click **Data** and explore the imported data in the **Data View**.
 
-# Exercise 3- Import a Less Structured Data from an Excel File
+# Exercise 3 - Import a Less Structured Data from an Excel File
 Continue with your Power BI file from the previous exercise. You want to import an Excel report containing population data for the countries that VanArsdel operates.
 1. Download the zip file containing the Country Population data. (Data is a subset of the “World Data Bank's Population, total” dataset). Extract the file to "C:\DAT207x". You can use other folders, but if you are going to use the starter file provided at each lab instead of your own file, then it is recommended to use the absolute path given above in order to successfully perform the schedule refresh in Lab 4.
 2.	Import the data from the file folder by clicking Get Data, clicking Excel and clicking Connect.
