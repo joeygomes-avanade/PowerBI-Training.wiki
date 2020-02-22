@@ -4,10 +4,10 @@ For the Data Transformation part we created three exercises:
 2. In the second exercise, you will import data from CSV files which resides in a file folder. You will append this new data to the corresponding existing data that comes from the Access Database.
 3. In the third exercise, you will import data to Power BI Desktop from an Excel file that is less structured.
 # Downloads
-In order to do the exercises please first download the following files. If the files are in a zip file, please extract the files as well.
-* [Exercise 1 file(s) - _PowerBI_Access_DB.rar_](https://github.com/joeygomes-avanade/PowerBI-Training/blob/master/PowerBI.rar)
-* Exercise 2 file(s)
-* Exercise 3 file(s)
+In order to do the exercises please first download the following files. If the files are in a zip file, please extract the files in separate folders.
+* [Exercise 1 file(s) - _PowerBI_Access_DB.zip_](https://github.com/joeygomes-avanade/PowerBI-Training/raw/master/PowerBI_Access_DB.zip)
+* [Exercise 2 file(s) - _PowerBI_Country_Population.zip_](https://github.com/joeygomes-avanade/PowerBI-Training/raw/master/PowerBI_Country_Population.zip)
+* [Exercise 3 file(s) - _PowerBI_International_Sales.zip_](https://github.com/joeygomes-avanade/PowerBI-Training/raw/master/PowerBI_International_Sales.zip)
 # Exercise 1 - Import & Transform Data from an Access Database:
 VanArsdel's US office stores the sales data on an Access database. You will need to perform analysis on that data, but before you can do so, you need to import the data to Power BI Desktop and perform some transformations.
 IMPORTANT! Before you start, if your locale settings are not English (United States), you might want to change this, since the data you will import is based on this locale. This is covered in "Changing Locale".
