@@ -44,7 +44,7 @@ IMPORTANT! Before you start, if your locale settings are not English (United Sta
 # Exercise 2 - Import Data from a Folder Containing CSV Files
 Continue with your Power BI file from the previous exercise. You want to create a Query for the International sales and append the Query to the Query from US Sales.
 1. On the Home ribbon, click **Get Data**, click **Folder**, and click **Connect**.
-3. Again navigate to the folder where you saved (and extracted) the Exercise 1 zip file. **Select the International Folder**, and click **OK**.
+3. Navigate to the folder where you saved (and extracted) the Exercise 2 zip file. **Select the International Folder**, and click **OK**.
 4. Click Edit.
 5.	In **QUERY SETTINGS** change the name to **International Sales**.
 6.	On the **Content header**, click **Combine Files**.
@@ -73,26 +73,24 @@ Continue with your Power BI file from the previous exercise. You want to create 
 
 # Exercise 3 - Import a Less Structured Data from an Excel File
 Continue with your Power BI file from the previous exercise. You want to import an Excel report containing population data for the countries that VanArsdel operates.
-1. Download the zip file containing the Country Population data. (Data is a subset of the “World Data Bank's Population, total” dataset). Extract the file to "C:\DAT207x". You can use other folders, but if you are going to use the starter file provided at each lab instead of your own file, then it is recommended to use the absolute path given above in order to successfully perform the schedule refresh in Lab 4.
-2.	Import the data from the file folder by clicking Get Data, clicking Excel and clicking Connect.
-3.	Select C:\DAT207x\Country Population by Year.xlsx and click Open.
-4.	Select Sheet1 and click Edit.
-5.	In QUERY SETTINGS change Name to Country Population.
-6.	On the ribbon, click Remove Rows, click Remove Top Rows, in Number of rows, type 3, and click OK.
-7.	On the ribbon, click Use First Row as Headers.
-8.	Select the 1999 column, hold Shift and select the 2014 column.
-9.	On the Transform ribbon, click Unpivot Columns.
-10.	Right-click the Attribute column header and click Rename.
-11.	Type Year and press Enter.
-12.	Right-click the Value column header and click Rename.
-13.	Type Population and press Enter.
-14.	Click the drop-down button on the Year header, unselect 1999, and click OK.
-15.	Click the Year header, on the Transform ribbon click Data Type, and click Whole Number.
-16.	Click the Population header, on the Transform ribbon click Data Type, and click Whole Number.
-17.	Click the Home ribbon.
-18.	Click Close & Apply.
-19.	If you receive an error, close the error, click the Model view, right-click each relationship connecting Country Population, and click Delete. Now click Apply changes.
-20.	Load the data into Power BI Desktop.
-21.	Explore the imported data in the Data View.
+1.	Import the data from the file folder by clicking Get **Data**, clicking Excel and clicking **Connect**.
+3.	Navigate to the folder where you saved (and extracted) the Exercise 3 zip file. Select _Country Population by Year.xlsx_ and click **Open**.
+4.	Select **Sheet1** and click **Edit**.
+5.	In **QUERY SETTINGS** change Name to **Country Population**.
+6.	On the ribbon, click **Remove Rows**, click **Remove Top Rows**, in **Number of rows**, type **3**, and click **OK**.
+7.	On the ribbon, click **Use First Row as Headers**.
+8.	Select the **1999** column, hold **Shift** and select the **2014** column.
+9.	On the **Transform** ribbon, click **Unpivot Columns**.
+10.	Right-click the **Attribute** column header and click **Rename**.
+11.	Type **Year** and press **Enter**.
+12.	Right-click the Value column header and click **Rename**.
+13.	**Type Population** and press **Enter**.
+14.	Click the drop-down button on the **Year** header, unselect **1999**, and click **OK**.
+15.	Click the **Year** header, on the **Transform** ribbon click **Data Type**, and click **Whole Number**.
+16.	Click the **Population** header, on the **Transform** ribbon click **Data Type**, and click **Whole Number**.
+17.	Click the **Home** ribbon.
+18.	Click **Close & Apply**.
+19.	If you receive an error, close the error, click the **Model** view, right-click each relationship connecting **Country Population**, and click **Delete**. Now click **Apply changes**.
+20.	Explore the imported data in the Data View.
 
 
