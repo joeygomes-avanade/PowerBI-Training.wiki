@@ -129,9 +129,9 @@ Now that you have the table relationships defined and the measures created, you 
 7.	In the navigation pane on the right, click **Location**, click the ellipses adjacent to **CountryZip** and click Hide in report view.
 8.	In the navigation pane on the right, click **Manufacturer**, click the ellipses adjacent to **ManufacturerID** and click **Hide** in report view.
 9.	Hide the following fields on the **Products** table from the report view.
-•	ProductID
-•	ManufacturerID
-•	Manufacturer
+* ProductID
+* ManufacturerID
+* Manufacturer
 1.	In the navigation pane on the right, click **Products**, click the ellipses adjacent to **ProductID** and click **Hide** in report view.
 2.	Click the ellipses adjacent to **ManufacturerID** and click **Hide** in report view.
 3.	Click the ellipses adjacent to **Manufacturer** and click **Hide** in report view.
