@@ -22,6 +22,9 @@ Let's start with an easy one. You want to show VanArsdel's sales (revenue) and u
 12.	At the bottom of the screen, right-click Page 1, and click Rename Page.
 13.	Type Sales and Units and press Enter.
 
+You should have something similar to the following:
+![Sales Visualization](https://github.com/joeygomes-avanade/PowerBI-Training/blob/master/sales_visualizations.png)
+
 # Exercise 2 - Part-to-Whole Report
 Now that you have the big picture, let's start analyzing the data sales data by product category, segment and manufacturer.
 1.	Use the same file you have already open.
@@ -43,6 +46,9 @@ Now that you have the big picture, let's start analyzing the data sales data by 
 17.	Modify the chart to use the **Slicer** visualization.
 18.	Rename the report sheet to **Sales Breakdown**.
 19.	Click **Save**, to save the Power BI file.
+
+You should have something similar to the following:
+![Sales Visualization](https://github.com/joeygomes-avanade/PowerBI-Training/blob/master/sales_breakdown_visualizations.png)
  
 # Exercise 3 - Relationship Report
 You would like to know more about the relationship between total units and total sales by category and segment. You choose to analyze this using a scatter chart.
@@ -61,6 +67,9 @@ You would like to know more about the relationship between total units and total
 * Size: YTD Sales
 * Play Axis: Year
 9.	Click **Save**, to save the Power BI file.
+
+You should have something similar to the following:
+![Sales Visualization](https://github.com/joeygomes-avanade/PowerBI-Training/blob/master/sales_relationship_visualizations.png)
  
 # Exercise 4 - Trend Report
 Let's do some trend analysis. First, let's show a chart to compare **Total Sales** and **Total Units** throughout the years. And then let's show two more charts showing the **Total Sales** and **Total Units** variances throughout the years.
@@ -80,3 +89,6 @@ Let's do some trend analysis. First, let's show a chart to compare **Total Sales
 14.	Add a **Text Box** to the report and enter **Yearly Trend** as the text.
 15.	Rename the report sheet to **Yearly Trend**.
 16.	Click **Save**, to save the **Power BI file**.
+
+You should have something similar to the following:
+![Sales Visualization](https://github.com/joeygomes-avanade/PowerBI-Training/blob/master/sales_yearly_trend_visualizations.png)
