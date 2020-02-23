@@ -44,8 +44,8 @@ Now that you have the big picture, let's start analyzing the data sales data by 
 18.	Rename the report sheet to **Sales Breakdown**.
 19.	Click **Save**, to save the Power BI file.
  
-Exercise 3 - Relationship Report
-You would like to know more about the relationship between total units and total sales by category and segment. You choose to analyze this using scatter chart.
+# Exercise 3 - Relationship Report
+You would like to know more about the relationship between total units and total sales by category and segment. You choose to analyze this using a scatter chart.
 1.	Use the same file you have already open.
 2.	Create a new report page by clicking **New Page** at the bottom of the report view.
 3.	In **VISUALIZATIONS**, click **Scatter Chart**.
@@ -56,13 +56,13 @@ You would like to know more about the relationship between total units and total
 8.	Ensure that the following fields are set in the visualization **Details**:
 * Details: Category
 * Legend: Segment
-* X Axis: Total Sales
-* Y Axis: Total Units
+* X-Axis: Total Sales
+* Y-Axis: Total Units
 * Size: YTD Sales
 * Play Axis: Year
 9.	Click **Save**, to save the Power BI file.
  
-Exercise 4 - Trend Report
+# Exercise 4 - Trend Report
 Let's do some trend analysis. First, let's show a chart to compare **Total Sales** and **Total Units** throughout the years. And then let's show two more charts showing the **Total Sales** and **Total Units** variances throughout the years.
 1.	Use the same file you have already open.
 2.	Create a new report page by clicking the **New Page** icon at the bottom of the report view.
