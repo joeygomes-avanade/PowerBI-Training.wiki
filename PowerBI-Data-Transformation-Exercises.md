@@ -8,6 +8,9 @@ In order to do the exercises please first download the following files. If the f
 * [Exercise 1 file(s) - _PowerBI_Access_DB.zip_](https://github.com/joeygomes-avanade/PowerBI-Training/raw/master/PowerBI_Access_DB.zip)
 * [Exercise 2 file(s) - _PowerBI_Country_Population.zip_](https://github.com/joeygomes-avanade/PowerBI-Training/raw/master/PowerBI_Country_Population.zip)
 * [Exercise 3 file(s) - _PowerBI_International_Sales.zip_](https://github.com/joeygomes-avanade/PowerBI-Training/raw/master/PowerBI_International_Sales.zip)
+# Creating a PowerBI Training Folder
+Create a new folder at C:\ called PowerBI_Training. Move all the downloaded zip files to that location and extract them all. Your folder structure should look like the image below.
+
 # Exercise 1 - Import & Transform Data from an Access Database:
 VanArsdel's US office stores the sales data on an Access database. You will need to perform analysis on that data, but before you can do so, you need to import the data to Power BI Desktop and perform some transformations.
 IMPORTANT! Before you start, if your locale settings are not English (United States), you might want to change this, since the data you will import is based on this locale. This is covered in "Changing Locale".
