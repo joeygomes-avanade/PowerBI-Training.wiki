@@ -15,3 +15,6 @@ If you already have a **valid PowerBI license** you can download the PowerBI des
 Click on the Windows search function and type **Microsoft Store**. The Microsoft store will appear in the result, click to open the application. Use the **search function** in the upper right corner and type PowerBI. In the results, you'll find **PowerBI Desktop**. Click to install it on your machine. 
 
 ![Download PowerBI via Microsoft Store](https://github.com/joeygomes-avanade/PowerBI-Training/blob/master/download_powerbi_via_store.png)
+
+# Disclaimer
+The material for these training exercises is taken from the edX PowerBI course. Some of the edX files are edited, also new files are added to complement and enhance the original course data. 
