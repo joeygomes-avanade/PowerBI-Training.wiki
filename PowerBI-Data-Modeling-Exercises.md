@@ -45,10 +45,13 @@ Now you want to create a relationship between the Sales table and the Locations 
 # Exercise 2- Last Year Comparison
 You want to know how much sales (revenue) in total does the VanArsdel have and to compare this with the figure from the same period last year. You need to create several calculated measures to help with this comparison. To do so, in either the Report view or the Data view, right-click the Sales table, click New Measure, and type in the corresponding DAX formulas for the measure you want to create. This will create the measures with the Home Table properties set to the Sales table.
 Specifically, you will create the following measures:
-1.	Total Sales: calculates the total sales. Format this measure as Currency. (Hint: Check out the SUM function).
-2.	LY Sales: calculates last year's sales. Format this measure as Currency. (Hint: You might find the CALCULATE and SAMEPERIODLASTYEAR function useful).
+1.	Total Sales: calculates the total sales. Format this measure as Currency. 
+(Hint: Check out the SUM function).
+2.	LY Sales: calculates last year's sales. Format this measure as Currency. 
+(Hint: You might find the CALCULATE and SAMEPERIODLASTYEAR function useful).
 3.	Sales Var: calculates sales variance between this year and last year's sales. Format this measure as Currency. (Hint: This is simply the difference between Total Sales and LY Sales).
-4.	Sales Var %: calculates sales variance between this year and last year's sales in percentage. Format this measure as Percentage. (Hint: This is simply the percentage of Sales Var from LY Sales. You might find the DIVIDE function useful).
+4.	Sales Var %: calculates sales variance between this year and last year's sales in percentage. Format this measure as Percentage. 
+(Hint: This is simply the percentage of Sales Var from LY Sales. You might find the DIVIDE function useful).
 1.	If it is not already open, open the Starting.pbix file.
 2.	In the navigation pane on the left, click **Data**.
 3.	In the navigation pane on the right, click **Sales**.
@@ -75,10 +78,14 @@ If you're stuck, check out the following DAX expressions to calculate similar me
 
 # Exercise 3 - Year to Date
 Year-to-date (YTD) is a period starting from the beginning of the current year and continuing up to the present date. You want to calculate the YTD sales and compare this with the figure from the same period last year. Specifically, you will create the following measures:
-1.	YTD Sales: calculates the YTD sales. Format this measure as **Currency**. (Hint: Check out the TOTALYTD function).
-2.	LY YTD Sales: calculates last year YTD sales. Format this measure as **Currency**. (Hint: You might find the CALCULATE and SAMEPERIODLASTYEAR function useful).
-3.	YTD Sales Var: calculates sales variance between this year and last year YTD sales. Format this measure as Currency. (Hint: This is simply the difference between YTD Sales and LY YTD Sales).
-4.	YTD Sales Var %: calculates sales variance between this year and last year YTD sales in percentage. Format this measure as **Percentage**. (Hint: This is simply the percentage of YTD Sales Var from LY YTD Sales. You might find the DIVIDE function useful).
+1.	YTD Sales: calculates the YTD sales. Format this measure as **Currency**. 
+(Hint: Check out the TOTALYTD function).
+2.	LY YTD Sales: calculates last year YTD sales. Format this measure as **Currency**. 
+(Hint: You might find the CALCULATE and SAMEPERIODLASTYEAR function useful).
+3.	YTD Sales Var: calculates sales variance between this year and last year YTD sales. Format this measure as Currency. 
+(Hint: This is simply the difference between YTD Sales and LY YTD Sales).
+4.	YTD Sales Var %: calculates sales variance between this year and last year YTD sales in percentage. Format this measure as **Percentage**. 
+(Hint: This is simply the percentage of YTD Sales Var from LY YTD Sales. You might find the DIVIDE function useful).
 Need a Little Help?
 If you're stuck, check out the following DAX expressions to calculate similar measures, but on Units instead of Revenue.
 * YTD Total Units: `YTD Total Units = TOTALYTD([Total Units],‘Date’[Date])`
@@ -87,7 +94,8 @@ If you're stuck, check out the following DAX expressions to calculate similar me
 * YTD Total Units Var %: `YTD Total Units Var % = DIVIDE([YTD Total Units Var],[LY YTD Total Units])`
 # Exercise 4 - Market Share
 VanArsdel’s sales comprise of products manufactured by VanArsdel and other companies. You want to know how much of these sales are VanArsdel’s own manufactured products. You decide to show this share in numbers and %. Specifically, you will create the following measures:
-* Total VanArsdel Sales: calculates sales where the manufacturer of the product is VanArsdel. Format this measure as Currency. (Hint: Use the CALCULATE function and filter by Manufacturer).
+* Total VanArsdel Sales: calculates sales where the manufacturer of the product is VanArsdel. Format this measure as Currency. 
+(Hint: Use the CALCULATE function and filter by Manufacturer).
 * % Sales Market Share: calculates the percentage of sales of VanArsdel manufactured products from the total sales. Format this measure as Percentage.
 1.	If it is not already open, open the Lab 2 - Starting.pbix file.
 2.	In the navigation pane on the left, click Data.
@@ -107,27 +115,27 @@ Now that you have the table relationships defined and the measures created, you 
 2.	Ensure both the International Sales and **Country Population** table are hidden from the report view using the following steps.
 3.	In the navigation pane on the left, click **Data**.
 4.	In the navigation pane on the right, click the ellipses (…) adjacent to **International Sales** and click **Hide** in report view.
-5.	In the navigation pane on the right, click the ellipses adjacent to **Country Population** and click Hide in report view.
-6.	Hide the following fields on the **Date** table from the report view:
-•	MonthNo
-•	MonthID
-•	Month
-1.	In the navigation pane on the right, click **Date**, click the ellipses adjacent to MonthNo and click Hide in report view.
-2.	In the navigation pane on the right, click **Date**, click the ellipses adjacent to MonthID and click Hide in report view.
+5.	In the navigation pane on the right, click the ellipses adjacent to **Country Population** and click **Hide** in report view.
+6.	**Hide** the following fields on the **Date** table from the report view:
+* MonthNo
+* MonthID
+* Month
+1.	In the navigation pane on the right, click **Date**, click the ellipses adjacent to MonthNo and click **Hide** in report view.
+2.	In the navigation pane on the right, click **Date**, click the ellipses adjacent to MonthID and click **Hide** in report view.
 3.	In the navigation pane on the right, click **Date**, click the ellipses adjacent to Month and click Hide in report view.
 4.	Sort the **MonthName** column by the **MonthNo** column using the following step.
 5.	Click the **MonthName** column and, on the **Modeling** ribbon, click Sort by **Column**, and click **MonthNo**.
 6.	Hide the **CountryZip** field on the **Location** table and the **ManufacturerID** field on the **Manufacturer** table from the report view using the following steps.
 7.	In the navigation pane on the right, click **Location**, click the ellipses adjacent to **CountryZip** and click Hide in report view.
 8.	In the navigation pane on the right, click **Manufacturer**, click the ellipses adjacent to **ManufacturerID** and click **Hide** in report view.
-9.	Hide the following fields on the Products table from the report view.
+9.	Hide the following fields on the **Products** table from the report view.
 •	ProductID
 •	ManufacturerID
 •	Manufacturer
-1.	In the navigation pane on the right, click Products, click the ellipses adjacent to ProductID and click Hide in report view.
+1.	In the navigation pane on the right, click **Products**, click the ellipses adjacent to **ProductID** and click **Hide** in report view.
 2.	Click the ellipses adjacent to **ManufacturerID** and click **Hide** in report view.
 3.	Click the ellipses adjacent to **Manufacturer** and click **Hide** in report view.
-4.	Hide the following fields on the Sales table from the report view.
+4.	**Hide** the following fields on the **Sales** table from the report view.
 * ProductID
 * Date
 * Zip
